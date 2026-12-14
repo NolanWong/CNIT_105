@@ -1,0 +1,6 @@
+﻿  Assignment09.c
+C:\Users\nolan\Documents\CNIT_105\Assignment09\Assignment09\Assignment09.c(80,9): warning C4476: 'printf' : unknown type field character ':' in format specifier
+C:\Users\nolan\Documents\CNIT_105\Assignment09\Assignment09\Assignment09.c(82,29): warning C4305: '*=': truncation from 'double' to 'float'
+C:\Users\nolan\Documents\CNIT_105\Assignment09\Assignment09\Assignment09.c(95,27): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\nolan\Documents\CNIT_105\Assignment09\Assignment09\Assignment09.c(97,35): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  Assignment09.vcxproj -> C:\Users\nolan\Documents\CNIT_105\Assignment09\x64\Debug\Assignment09.exe

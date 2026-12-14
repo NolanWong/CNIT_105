@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\nolan\\Documents\\PracticeBS\\",
+  "WorkspaceRootPath": "C:\\Users\\nolan\\Documents\\CNIT_105\\PracticeBS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B75BA9CE-1C03-42C8-AFA2-B4694D8BDA61}|PracticeBS\\PracticeBS.vcxproj|C:\\Users\\nolan\\Documents\\PracticeBS\\PracticeBS\\Test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{B75BA9CE-1C03-42C8-AFA2-B4694D8BDA61}|PracticeBS\\PracticeBS.vcxproj|C:\\Users\\nolan\\Documents\\CNIT_105\\PracticeBS\\PracticeBS\\Test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B75BA9CE-1C03-42C8-AFA2-B4694D8BDA61}|PracticeBS\\PracticeBS.vcxproj|solutionrelative:PracticeBS\\Test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -20,9 +20,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Test.c",
-              "DocumentMoniker": "C:\\Users\\nolan\\Documents\\PracticeBS\\PracticeBS\\Test.c",
+              "DocumentMoniker": "C:\\Users\\nolan\\Documents\\CNIT_105\\PracticeBS\\PracticeBS\\Test.c",
               "RelativeDocumentMoniker": "PracticeBS\\Test.c",
-              "ToolTip": "C:\\Users\\nolan\\Documents\\PracticeBS\\PracticeBS\\Test.c",
+              "ToolTip": "C:\\Users\\nolan\\Documents\\CNIT_105\\PracticeBS\\PracticeBS\\Test.c",
               "RelativeToolTip": "PracticeBS\\Test.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",

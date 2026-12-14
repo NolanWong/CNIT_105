@@ -1,0 +1,5 @@
+﻿  InLab09.c
+C:\Users\nolan\Documents\CNIT_105\InLab09\InLab09\InLab09.c(34,19): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\nolan\Documents\CNIT_105\InLab09\InLab09\InLab09.c(34,34): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\nolan\Documents\CNIT_105\InLab09\InLab09\InLab09.c(34,39): warning C4305: 'initializing': truncation from 'double' to 'float'
+  InLab09.vcxproj -> C:\Users\nolan\Documents\CNIT_105\InLab09\x64\Debug\InLab09.exe
